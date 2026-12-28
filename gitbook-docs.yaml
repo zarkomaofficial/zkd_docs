@@ -2,10 +2,16 @@ $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: Zarkoma Docs
   structure:
-    - type: space
-      key: space-docs
+    - type: section
+      key: section-1
       title: Zarkoma Docs
-      path: docs
+      path: zarkoma-docs
       default: true
-      content:
-        directory: .
+      children:
+        - type: space
+          key: space-docs
+          title: Zarkoma Docs
+          path: docs
+          default: true
+          content:
+            directory: ./
