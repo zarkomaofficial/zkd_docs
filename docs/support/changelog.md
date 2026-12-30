@@ -6,6 +6,10 @@ description: What changed in each version.
 
 ## zkd_interact
 
+### 1.2.1
+
+- AI drivers now try to steer around placed props. Turn it off with `trafficAvoids` in `Config.Props`
+
 ### 1.2.0
 
 - Props: `E` is now Spawn & Duplicate, and `R` places just one

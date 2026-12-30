@@ -8,7 +8,7 @@ description: An interaction menu for police, fire, EMS and civilians.
 
 <figure><img src="../../.gitbook/assets/zkd_interact_list.png" alt="The list menu open in game on the Police page" width="375"><figcaption><p>The list</p></figcaption></figure>
 
-**Version 1.2.0** · QB-Core, Qbox, ESX, Nat2K15 (framework V2) and standalone
+**Version 1.2.1** · QB-Core, Qbox, ESX, Nat2K15 (framework V2) and standalone
 
 ## For police
 

@@ -38,6 +38,10 @@ Open **Scene > Props** and pick one. A see-through copy shows where it will go.
 
 Each player can have 15 props out at once. Change this with `perPlayer` in `Config.Props`. Spike strips are placed one at a time with `E`.
 
+{% hint style="info" %}
+AI drivers try to steer around props, but they need room. If you're closing a whole lane or road, add a **speed zone** from the Scene page too, set to **Stopped** or a low speed.
+{% endhint %}
+
 ## Sounds
 
 The menu plays a sound when you move, select and go back. Set the default volume with `Config.Menu.sound`, from `0` (off) to `100`. Players can change it for themselves.
