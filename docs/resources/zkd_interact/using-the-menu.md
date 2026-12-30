@@ -39,11 +39,34 @@ Open **Scene > Props** and pick one. A see-through copy shows where it will go.
 | Scroll | Turns it |
 | Backspace | Finish |
 
-Each player can have 15 props out at once. Change this with `perPlayer` in `Config.Props`. Spike strips are placed one at a time with `E`.
+Each player can have 15 props out at once. Change this with `perPlayer` in `Config.Props`. To pick one up, use `ox_target` or `qb-target` on it, or **Pick up nearest** in the menu.
 
 {% hint style="info" %}
 AI drivers try to steer around props, but they need room. If you're closing a whole lane or road, add a **speed zone** from the Scene page too, set to **Stopped** or a low speed.
 {% endhint %}
+
+## Spike strips
+
+Open **Scene > Spike strip**. You can lay up to three in a line, and have one line out at a time.
+
+| Key | What it does |
+|---|---|
+| `E` | Places the line |
+| `R` | Changes the length: one, two or three strips |
+| Scroll | Turns it |
+| Backspace | Cancel |
+
+Pick it up with your target script or from the **Scene** page. Picking up any strip removes the whole line.
+
+Change the limits with `length` and `perPlayer` in `Config.Spikes`.
+
+## Panic and backup
+
+An alert shows on screen with who needs help, where they are and how far away. It also adds a blip to the map.
+
+- Press `G` to set a waypoint to the latest alert. Players can change the key in **Settings > Key Bindings > FiveM**.
+- The officer who sent it sees the alert too, with how many people it went to.
+- Alerts go to police and fire who are on duty. Set `shared = false` in `Config.Alerts` to keep them separate.
 
 ## Sounds
 

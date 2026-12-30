@@ -6,6 +6,15 @@ description: What changed in each version.
 
 ## zkd_interact
 
+### 1.3.0
+
+- Pick up props and spike strips with `ox_target` or `qb-target`
+- Spike strips: lay up to three in a line with `R`. Each officer can have one line out at a time
+- Panic and backup now show an alert on screen, with `G` to set a waypoint
+- The officer who sends an alert now sees it too, with how many people it went to
+- Fixed alerts not reaching anyone when `Config.Duty.required` is `false`
+- New settings: `Config.Spikes.length`, `Config.Alerts.showFor` and `Config.Keys.respond`
+
 ### 1.2.2
 
 - Vehicle actions now skip vehicles that only exist on one player's game
