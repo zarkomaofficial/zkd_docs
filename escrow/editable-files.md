@@ -1,0 +1,26 @@
+---
+description: The files you can open and change in each resource.
+---
+
+# What you can edit
+
+Escrow only protects Lua code and some model files. Images, sounds, JSON and web files are never encrypted. On top of that, we leave these Lua files open:
+
+| Resource | Open files | Use them for |
+|---|---|---|
+| zkd_hud | `config.lua` | All settings |
+| | `locales/*.lua` | Text and translations |
+| | `data/weapons.lua` | Weapon names |
+| | `bridge/*.lua` | Framework support |
+| | `client/editable.lua` | Notifications, fuel, seatbelt and cruise scripts |
+| zkd_gsr | `config.lua` | All settings and text |
+| | `client/editable.lua` | Notifications |
+| | `server/bridge.lua` | Framework and inventory support |
+| zkd_radio | `config.lua` | All settings |
+| zkd_notify | `config.lua` | All settings |
+
+{% hint style="info" %}
+Adding files to `escrow_ignore` in a downloaded resource doesn't unlock them. That setting only works before a resource is uploaded to Cfx.re.
+{% endhint %}
+
+If you change framework or bridge files, keep a backup of the original. We can only support the version we released.
