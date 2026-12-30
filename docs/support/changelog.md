@@ -41,6 +41,10 @@ description: What changed in each version.
 
 ## zkd_notify
 
+### 0.2.7
+
+- Fixed the top-center and bottom-center positions showing on the left
+
 ### 0.2.6
 
 - Corrected the shim path in the install guide

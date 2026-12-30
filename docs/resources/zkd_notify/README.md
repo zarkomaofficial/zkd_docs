@@ -6,7 +6,7 @@ description: Notifications and progress bars with settings for each player.
 
 <figure><img src="../../.gitbook/assets/zkd_notify.png" alt="zkd_notify"></figure>
 
-**Version 0.2.6** · Works with any framework, or none
+**Version 0.2.7** · Works with any framework, or none
 
 ## Features
 
