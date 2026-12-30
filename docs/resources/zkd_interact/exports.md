@@ -1,13 +1,7 @@
 ---
-hidden: true
-noIndex: true
 ---
 
 # Exports and events
-
-{% hint style="warning" %}
-**Draft.** This page is still being worked on and may change.
-{% endhint %}
 
 ## Client
 

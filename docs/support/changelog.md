@@ -4,6 +4,28 @@ description: What changed in each version.
 
 # Changelog
 
+## zkd_interact
+
+### 1.2.2
+
+- Vehicle actions now skip vehicles that only exist on one player's game
+
+### 1.2.1
+
+- AI drivers now try to steer around placed props. Turn it off with `trafficAvoids` in `Config.Props`
+
+### 1.2.0
+
+- Props: `E` is now Spawn & Duplicate, and `R` places just one
+
+### 1.1.0
+
+- Added menu sounds, with a volume setting for each player
+
+### 1.0.0
+
+- First release
+
 ## zkd_hud
 
 ### 1.3.0
@@ -32,7 +54,7 @@ description: What changed in each version.
 
 ### 1.3.0
 
-- Added the `CanSwab` and `Swab` client exports
+- Added the `CanSwab` and `Swab` client exports, used by `zkd_interact`
 
 ### 1.2.0
 

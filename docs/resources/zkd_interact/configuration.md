@@ -1,13 +1,7 @@
 ---
-hidden: true
-noIndex: true
 ---
 
 # Configuration
-
-{% hint style="warning" %}
-**Draft.** This page is still being worked on and may change.
-{% endhint %}
 
 General settings are in `config/config.lua`, with a comment beside each one.
 

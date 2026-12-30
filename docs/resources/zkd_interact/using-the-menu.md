@@ -1,13 +1,7 @@
 ---
-hidden: true
-noIndex: true
 ---
 
 # Using the menu
-
-{% hint style="warning" %}
-**Draft.** This page is still being worked on and may change.
-{% endhint %}
 
 Press `M` or type `/interact`.
 

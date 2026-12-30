@@ -1,13 +1,7 @@
 ---
-hidden: true
-noIndex: true
 ---
 
 # Emotes
-
-{% hint style="warning" %}
-**Draft.** This page is still being worked on and may change.
-{% endhint %}
 
 99 emotes, 24 walking styles and 11 moods are built in. They only use GTA's own animations, so you don't need an emote pack.
 

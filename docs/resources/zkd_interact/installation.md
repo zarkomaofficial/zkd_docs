@@ -1,13 +1,7 @@
 ---
-hidden: true
-noIndex: true
 ---
 
 # Installation
-
-{% hint style="warning" %}
-**Draft.** This page is still being worked on and may change.
-{% endhint %}
 
 1. Put `zkd_interact` in your `resources` folder. Don't rename it.
 2. Stop your old interaction menu.

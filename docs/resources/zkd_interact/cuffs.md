@@ -1,13 +1,7 @@
 ---
-hidden: true
-noIndex: true
 ---
 
 # Cuffs and escaping
-
-{% hint style="warning" %}
-**Draft.** This page is still being worked on and may change.
-{% endhint %}
 
 Police can cuff someone behind their back or in front. Use **Cuff** again to take them off. Cuffed or downed players can be dragged and put in vehicles.
 
