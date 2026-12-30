@@ -4,7 +4,9 @@ description: An interaction menu for police, fire, EMS and civilians.
 
 # zkd_interact
 
-<figure><img src="../../.gitbook/assets/zkd_interact.png" alt="The list and wheel versions of the menu"></figure>
+<figure><img src="../../.gitbook/assets/zkd_interact_wheel.png" alt="The wheel menu open in game"><figcaption><p>The wheel</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/zkd_interact_list.png" alt="The list menu open in game on the Police page" width="375"><figcaption><p>The list</p></figcaption></figure>
 
 **Version 1.1.0** · QB-Core, Qbox, ESX, Nat2K15 (framework V2) and standalone
 

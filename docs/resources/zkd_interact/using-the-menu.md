@@ -2,6 +2,16 @@
 
 Press `M` or type `/interact`.
 
+{% tabs %}
+{% tab title="Wheel" %}
+<figure><img src="../../.gitbook/assets/zkd_interact_wheel.png" alt="The wheel menu open in game"></figure>
+{% endtab %}
+
+{% tab title="List" %}
+<figure><img src="../../.gitbook/assets/zkd_interact_list.png" alt="The list menu open in game on the Police page" width="375"></figure>
+{% endtab %}
+{% endtabs %}
+
 | | List | Wheel |
 |---|---|---|
 | Move | Arrow keys | Mouse |
