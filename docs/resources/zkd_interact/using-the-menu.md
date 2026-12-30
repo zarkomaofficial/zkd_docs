@@ -25,6 +25,19 @@ You can keep walking or driving with it open.
 
 Each player can choose a list or a wheel, the colour, the sound volume, and the list's position and size. Up to 12 favourite actions and emotes can be pinned to the first page. Set the server's default, or stop players changing it, in `Config.Menu`.
 
+## Placing props
+
+Open **Scene > Props** and pick one. A see-through copy shows where it will go.
+
+| Key | What it does |
+|---|---|
+| `E` | **Spawn & Duplicate:** places one and keeps going |
+| `R` | Places just one |
+| Scroll | Turns it |
+| Backspace | Finish |
+
+Each player can have 15 props out at once. Change this with `perPlayer` in `Config.Props`. Spike strips are placed one at a time with `E`.
+
 ## Sounds
 
 The menu plays a sound when you move, select and go back. Set the default volume with `Config.Menu.sound`, from `0` (off) to `100`. Players can change it for themselves.
