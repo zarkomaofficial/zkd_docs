@@ -1,0 +1,47 @@
+---
+description: What changed in each version.
+---
+
+# Changelog
+
+## zkd_hud
+
+### 1.3.0
+
+- Added support for Nat2K15's framework V2: departments, AOP, priority and peacetime
+- New default layout
+
+### 1.2.1
+
+- The vehicle panel now uses the arrow keys and Enter
+- Fixed `F7` not closing the vehicle panel
+
+## zkd_radio
+
+### 1.4.3
+
+- Fixed names, jobs and restricted frequencies on Qbox
+- `config.lua` stays editable in escrowed copies
+
+### 1.4.2
+
+- Civilians are now blocked by default on Nat2K15 servers once a restricted range is set
+- Updated the README
+
+## zkd_gsr
+
+### 1.2.0
+
+- Uses the law enforcement setting from Nat2K15's framework
+- Access updates as soon as a player changes character
+
+### 1.1.0
+
+- New look to match zkd_radio
+
+## zkd_notify
+
+### 0.2.6
+
+- Corrected the shim path in the install guide
+- `exports/shim.lua` stays readable in escrowed copies
