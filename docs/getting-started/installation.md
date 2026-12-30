@@ -39,7 +39,6 @@ ensure zkd_hud
 ensure zkd_radio
 ensure zkd_gsr
 ensure zkd_interact
-ensure zkd_lightbar
 ```
 {% endcode %}
 
@@ -57,5 +56,4 @@ Open the resource's `config.lua`, change what you need, then restart the server.
 | zkd_radio | `pma-voice` | `rpemotes-reborn`, `dpemotes` |
 | zkd_gsr | `ox_target` or `qb-target` | `ox_inventory`, `qb-inventory`, ESX inventory |
 | zkd_interact | OneSync | `ox_target`, `qb-target`, `zkd_gsr` |
-| zkd_lightbar | OneSync | Luxart Vehicle Control v3, `zkd_interact` duty |
 | zkd_notify | Nothing | Any Lua resource |

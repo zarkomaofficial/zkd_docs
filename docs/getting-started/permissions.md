@@ -17,8 +17,6 @@ Our resources use FiveM's ACE permissions, set in `server.cfg`.
 | `zkd_interact.leo` | zkd_interact | Every police department |
 | `zkd_interact.fire` | zkd_interact | Every fire and EMS department |
 | `zkd_interact.admin` | zkd_interact | Repairing vehicles, and releasing prisoners from anywhere |
-| `zkd_lightbar.use` | zkd_lightbar | Fitting lights to vehicles, on any framework |
-| `zkd_lightbar.admin` | zkd_lightbar | Saving and deleting presets for everyone |
 
 You can also create your own for [radio animations](../resources/zkd_radio/talk-animations.md).
 
@@ -33,7 +31,6 @@ add_principal identifier.discord:000000000000000000 group.leo
 # Give the groups permissions
 add_ace group.admin zkd_hud.admin allow
 add_ace group.leo zkd_gsr.use allow
-add_ace group.leo zkd_lightbar.use allow
 add_ace group.leo zkd_radio.restricted allow
 ```
 {% endcode %}
