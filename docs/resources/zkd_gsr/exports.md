@@ -1,6 +1,13 @@
 # Exports and events
 
-All of these are server-side.
+## Client
+
+```lua
+exports.zkd_gsr:CanSwab()             -- can this player use a kit?
+exports.zkd_gsr:Swab(ped)             -- start a test on a player's ped
+```
+
+## Server
 
 ```lua
 exports.zkd_gsr:HasResidue(source)    -- true or false

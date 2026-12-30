@@ -4,6 +4,12 @@ description: What changed in each version.
 
 # Changelog
 
+## zkd_interact
+
+### 1.0.0
+
+- First release
+
 ## zkd_hud
 
 ### 1.3.0
@@ -29,6 +35,10 @@ description: What changed in each version.
 - Updated the README
 
 ## zkd_gsr
+
+### 1.3.0
+
+- Added the `CanSwab` and `Swab` client exports, used by `zkd_interact`
 
 ### 1.2.0
 

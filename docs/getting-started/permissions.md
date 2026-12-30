@@ -14,6 +14,9 @@ Our resources use FiveM's ACE permissions, set in `server.cfg`.
 | `zkd_hud.job.safr` | zkd_hud | Standalone only: shows the player as SAFR |
 | `zkd_radio.restricted` | zkd_radio | Standalone only: joining restricted frequencies |
 | `zkd_gsr.use` | zkd_gsr | Using the swab kit, on any framework |
+| `zkd_interact.leo` | zkd_interact | Every police department |
+| `zkd_interact.fire` | zkd_interact | Every fire and EMS department |
+| `zkd_interact.admin` | zkd_interact | Repairing vehicles, and releasing prisoners from anywhere |
 
 You can also create your own for [radio animations](../resources/zkd_radio/talk-animations.md).
 

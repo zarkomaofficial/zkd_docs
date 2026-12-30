@@ -4,13 +4,13 @@ description: Supported frameworks and how they are detected.
 
 # Frameworks
 
-| Framework | Default resource name | zkd_hud | zkd_radio | zkd_gsr |
-|---|---|---|---|---|
-| QB-Core | `qb-core` | Yes | Yes | Yes |
-| Qbox | `qbx_core` | Yes | Yes | Yes |
-| ESX | `es_extended` | Yes | Yes | Yes |
-| Nat2K15 (framework V2) | `framework` | Yes | Yes | Yes |
-| Standalone | none | Yes | Yes | Yes |
+| Framework | Default resource name | zkd_hud | zkd_radio | zkd_gsr | zkd_interact |
+|---|---|---|---|---|---|
+| QB-Core | `qb-core` | Yes | Yes | Yes | Yes |
+| Qbox | `qbx_core` | Yes | Yes | Yes | Yes |
+| ESX | `es_extended` | Yes | Yes | Yes | Yes |
+| Nat2K15 (framework V2) | `framework` | Yes | Yes | Yes | Yes |
+| Standalone | none | Yes | Yes | Yes | Yes |
 
 `zkd_notify` doesn't use a framework, so it works on all of them.
 
@@ -20,7 +20,7 @@ description: Supported frameworks and how they are detected.
 
 To choose one yourself:
 
-| Framework | zkd_hud and zkd_gsr | zkd_radio |
+| Framework | zkd_hud, zkd_gsr and zkd_interact | zkd_radio |
 |---|---|---|
 | QB-Core | `'qb'` | `"qb-core"` |
 | Qbox | `'qbox'` | `"qbox"` |
@@ -45,5 +45,6 @@ Config.FrameworkResources = {
 
 - Departments come from `Config.deptInfo` in the framework's config.
 - `zkd_hud` shows the department, and follows the framework's AOP, priority and peacetime.
+- `zkd_interact` gives police tools to departments with `leoPermissions = true`.
 - `zkd_gsr` lets in departments with `leoPermissions = true`.
 - `zkd_radio` blocks the levels in `Config.RestrictedLevels` from restricted frequencies.

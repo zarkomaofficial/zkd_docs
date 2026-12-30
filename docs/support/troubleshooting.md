@@ -111,6 +111,40 @@ It's probably part of an MLO. Add its position to `Config.Sinks.spots`.
 
 </details>
 
+## zkd_interact
+
+<details>
+
+<summary>I don't have the police or fire page</summary>
+
+Go on duty first. If there's no duty option, your job or department isn't in `match` in `config/departments.lua`, and you don't have the permission.
+
+</details>
+
+<details>
+
+<summary>The GSR option is missing</summary>
+
+Update `zkd_gsr` to 1.3.0 or newer, and check the player is allowed to use a kit.
+
+</details>
+
+<details>
+
+<summary>There's no weapon rack option on the trunk</summary>
+
+You need to be on duty police, and the vehicle needs GTA's emergency class. Add other vehicles to `alsoModels` in `Config.Rack`. Some vehicles have no trunk to target, so stand behind them and use the **Vehicle** page.
+
+</details>
+
+<details>
+
+<summary>`/e` doesn't work</summary>
+
+It's turned off while `rpemotes-reborn` or `dpemotes` is installed. Use the menu, or remove the pack.
+
+</details>
+
 ## zkd_notify
 
 <details>
