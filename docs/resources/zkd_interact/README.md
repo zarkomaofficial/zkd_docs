@@ -6,7 +6,7 @@ description: An interaction menu for police, fire, EMS and civilians.
 
 <figure><img src="../../.gitbook/assets/zkd_interact.png" alt="The list and wheel versions of the menu"></figure>
 
-**Version 1.0.0** · QB-Core, Qbox, ESX, Nat2K15 (framework V2) and standalone
+**Version 1.1.0** · QB-Core, Qbox, ESX, Nat2K15 (framework V2) and standalone
 
 ## For police
 

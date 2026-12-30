@@ -6,6 +6,10 @@ description: What changed in each version.
 
 ## zkd_interact
 
+### 1.1.0
+
+- Added menu sounds, with a volume setting for each player
+
 ### 1.0.0
 
 - First release

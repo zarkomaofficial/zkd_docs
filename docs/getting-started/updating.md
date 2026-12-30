@@ -25,6 +25,7 @@ Don't paste your old `config.lua` over the new one. New versions often add setti
 | zkd_hud | `data/default_layout.json` | The layout new players start with |
 | zkd_hud, zkd_gsr, zkd_interact | `web/logo.png` | Your logo |
 | zkd_notify | `html/sounds/` | Your own notification sounds, if you changed them |
+| zkd_interact | `web/sounds/` | Your own menu sounds, if you changed them |
 | zkd_interact | `config/departments.lua` | Your departments. Copy your list into the new file |
 
 Players' own HUD layouts, radio settings and notification settings are saved on their own PCs, so an update doesn't remove them.
