@@ -33,6 +33,12 @@ Departments are in `config/departments.lua`. LSPD, BCSO, SASP and SAFR are inclu
 
 Set `Config.Duty.required = false` to let departments use their tools without going on duty.
 
+## Give police the fire and EMS tools
+
+Set `Config.PoliceUseFireTools = true` in `config/config.lua`. On duty police then get the **Fire and EMS** page as well as their own, and can admit and release patients.
+
+They still count as police for duty, blips, alerts, vehicles and uniforms. If `fireAnyone` is on in `Config.Drag`, police can also drag anyone without cuffs.
+
 ## Duty blips
 
 People on duty see each other on the map. Turn it off with `Config.DutyBlips.enabled = false`.

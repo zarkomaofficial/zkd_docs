@@ -6,6 +6,11 @@ description: What changed in each version.
 
 ## zkd_interact
 
+### 1.4.0
+
+- New setting: `Config.PoliceUseFireTools` gives police the Fire and EMS page and its tools. Off by default
+- Fixed the menu's **Drag** choosing a nearby player who wasn't cuffed or down when used by fire and EMS
+
 ### 1.3.0
 
 - Pick up props and spike strips with `ox_target` or `qb-target`
