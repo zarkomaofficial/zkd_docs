@@ -7,6 +7,7 @@
 * [Installation](getting-started/installation.md)
 * [Frameworks](getting-started/frameworks.md)
 * [Permissions](getting-started/permissions.md)
+* [Languages](getting-started/languages.md)
 * [Updating](getting-started/updating.md)
 
 ## Escrow
