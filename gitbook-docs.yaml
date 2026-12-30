@@ -1,10 +1,7 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
-
 site:
   title: ZarkomaDevelopment
   structure:
-    # Don't change the key after the first sync. GitBook would replace the space with a new one.
     - type: space
       key: docs
       title: Documentation
