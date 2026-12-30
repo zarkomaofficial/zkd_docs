@@ -4,7 +4,17 @@ description: What changed in each version.
 
 # Changelog
 
+## zkd_lightbar
+
+### 1.0.0
+
+- First release
+
 ## zkd_interact
+
+### 1.2.2
+
+- Vehicle actions no longer pick up light bars attached to a car
 
 ### 1.2.1
 

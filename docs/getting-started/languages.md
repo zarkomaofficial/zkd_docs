@@ -47,3 +47,5 @@ Department, vehicle, prop and emote names in `zkd_interact` are in its `config` 
 ## Other resources
 
 `zkd_gsr` has all its text in `Config.Text` in `config.lua`.
+
+`zkd_lightbar` comes in English. You can add a language to its `locales` folder in the same way.
