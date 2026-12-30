@@ -10,11 +10,11 @@ description: Add physical light bars to the editor.
 **Draft.** This page is still being worked on and may change.
 {% endhint %}
 
-Light bars listed in `Config.Models` show up in the editor when their resource is running.
-
-The free `lightbars` pack by Everett is already set up: two long sticks, a twin stick and a dash light. It isn't included with `zkd_lightbar`.
+Four light bars are included: two long sticks, a twin stick and a dash light. They were made by Everett (Munky). Place them from **Light bars** in the editor.
 
 ## Add your own
+
+Put the model's files in the `stream` folder, or run it as its own resource, then add it to the list. Models that aren't on the server don't show in the editor.
 
 {% code title="config.lua" %}
 ```lua

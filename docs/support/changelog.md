@@ -6,6 +6,10 @@ description: What changed in each version.
 
 ## zkd_lightbar
 
+### 1.1.0
+
+- Light bar models are now included, so the separate `lightbars` resource isn't needed
+
 ### 1.0.0
 
 - First release
