@@ -1,4 +1,13 @@
+---
+hidden: true
+noIndex: true
+---
+
 # Departments and duty
+
+{% hint style="warning" %}
+**Draft.** This page is still being worked on and may change.
+{% endhint %}
 
 Departments are in `config/departments.lua`. LSPD, BCSO, SASP and SAFR are included as examples.
 

@@ -1,8 +1,14 @@
 ---
+hidden: true
+noIndex: true
 description: An interaction menu for police, fire, EMS and civilians.
 ---
 
 # zkd_interact
+
+{% hint style="warning" %}
+**Draft.** This page is still being worked on and may change.
+{% endhint %}
 
 <figure><img src="../../.gitbook/assets/zkd_interact_wheel.png" alt="The wheel menu open in game"><figcaption><p>The wheel</p></figcaption></figure>
 
