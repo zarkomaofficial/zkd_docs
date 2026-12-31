@@ -6,7 +6,7 @@ description: Blacklists, world settings and server tools, set up in game.
 
 <figure><img src="../../.gitbook/assets/zkd_core_setup.png" alt="The Blacklists step of the setup screen"><figcaption><p>Setup, step by step</p></figcaption></figure>
 
-**Version 1.0.0** · Works with any framework, or none
+**Version 1.0.0** · Free · Works with any framework, or none
 
 ## Features
 
