@@ -8,7 +8,7 @@ Our resources use FiveM's ACE permissions, set in `server.cfg`.
 
 | Permission | Resource | Allows |
 |---|---|---|
-| `zkd_hud.admin` | zkd_hud | Changing AOP, priority and peacetime, and setting the server's default layout |
+| `zkd_hud.admin` | zkd_hud | Opening the config screen, changing AOP, priority and peacetime, and setting the server's default layout |
 | `zkd_hud.job.lspd` | zkd_hud | Standalone only: shows the player as LSPD |
 | `zkd_hud.job.bcso` | zkd_hud | Standalone only: shows the player as BCSO |
 | `zkd_hud.job.safr` | zkd_hud | Standalone only: shows the player as SAFR |

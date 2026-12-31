@@ -11,7 +11,7 @@ add_ace group.admin zkd_hud.admin allow
 ```
 {% endcode %}
 
-4. Restart the server, join, and type `/hud`.
+4. Restart the server, join, and type `/hud`. Admins can type `/zkd_hud:config` to change the server's settings.
 
 No database is needed. OneSync must be on for other players to see your indicators.
 

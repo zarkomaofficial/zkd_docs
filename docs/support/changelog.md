@@ -42,6 +42,12 @@ description: What changed in each version.
 
 ## zkd_hud
 
+### 1.4.0
+
+- New config screen: `/zkd_hud:config` changes the server's settings in game. HUD admins can already use it
+- Most settings are live as soon as you save. Players who are editing their layout aren't interrupted
+- The page is now one file, `web/index.html`. The logo moved to `web/images/`
+
 ### 1.3.0
 
 - Added support for Nat2K15's framework V2: departments, AOP, priority and peacetime

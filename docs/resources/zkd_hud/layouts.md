@@ -59,4 +59,4 @@ Config.Customisation = {
 
 ## Your logo
 
-Replace `web/logo.png` with your own, then turn on **Server logo** in `/hud`.
+Replace `web/images/logo.png` with your own, then turn on **Server logo** in `/hud`.

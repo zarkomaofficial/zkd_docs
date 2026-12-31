@@ -1,6 +1,8 @@
 # Configuration
 
-Everything is in `config.lua`, with a comment beside each setting. These are the ones most servers change.
+Change these in game with `/zkd_hud:config`, or in `config.lua`. See [In-game settings](../../getting-started/in-game-settings.md) for how the two work together.
+
+These are the ones most servers change. Positions, designs and colours are made in the [layout editor](layouts.md).
 
 ## General
 
