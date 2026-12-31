@@ -6,7 +6,7 @@ description: A gunshot residue swab kit for law enforcement.
 
 <figure><img src="../../.gitbook/assets/zkd_gsr.png" alt="zkd_gsr"></figure>
 
-**Version 1.4.0** · QB-Core, Qbox, ESX, Nat2K15 and standalone
+**Version 1.4.1** · QB-Core, Qbox, ESX, Nat2K15 and standalone
 
 Target a player, swab their hands, and find out if they've fired a gun recently.
 

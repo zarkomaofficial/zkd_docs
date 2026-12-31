@@ -33,3 +33,13 @@ Don't paste your old `config.lua` over the new one. New versions often add setti
 | zkd_interact | `config/departments.lua` | Your departments. Copy your list into the new file |
 
 Players' own HUD layouts, radio settings and notification settings are saved on their own PCs, so an update doesn't remove them.
+
+## Knowing when to update
+
+When it starts, each resource shows its version in the server console, and says when there is a newer one. It reads the [changelog](../support/changelog.md) from GitHub and sends nothing. To turn the check off:
+
+{% code title="server.cfg" %}
+```cfg
+set zkd_version_check false
+```
+{% endcode %}

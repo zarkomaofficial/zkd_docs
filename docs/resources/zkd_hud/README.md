@@ -6,7 +6,7 @@ description: A HUD that every player can rearrange and restyle for themselves.
 
 <figure><img src="../../.gitbook/assets/zkd_hud.png" alt="zkd_hud"></figure>
 
-**Version 1.4.0** · QB-Core, Qbox, ESX, Nat2K15 (framework V2) and standalone
+**Version 1.4.1** · QB-Core, Qbox, ESX, Nat2K15 (framework V2) and standalone
 
 ## What's on screen
 

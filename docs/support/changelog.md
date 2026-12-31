@@ -6,6 +6,10 @@ description: What changed in each version.
 
 ## zkd_interact
 
+### 1.5.1
+
+- The server console shows its version on start, and tells you when there is an update
+
 ### 1.5.0
 
 - New config screen: `/zkd_interact:config` changes every setting in game. It needs the `zkd_interact.admin` permission
@@ -49,6 +53,10 @@ description: What changed in each version.
 
 ## zkd_hud
 
+### 1.4.1
+
+- The server console shows its version on start, and tells you when there is an update
+
 ### 1.4.0
 
 - New config screen: `/zkd_hud:config` changes the server's settings in game. HUD admins can already use it
@@ -66,6 +74,10 @@ description: What changed in each version.
 - Fixed `F7` not closing the vehicle panel
 
 ## zkd_radio
+
+### 1.5.1
+
+- The server console shows its version on start, and tells you when there is an update
 
 ### 1.5.0
 
@@ -86,6 +98,10 @@ description: What changed in each version.
 - Updated the README
 
 ## zkd_gsr
+
+### 1.4.1
+
+- The server console shows its version on start, and tells you when there is an update
 
 ### 1.4.0
 
@@ -108,6 +124,10 @@ description: What changed in each version.
 - New look to match zkd_radio
 
 ## zkd_notify
+
+### 0.3.1
+
+- The server console shows its version on start, and tells you when there is an update
 
 ### 0.3.0
 
