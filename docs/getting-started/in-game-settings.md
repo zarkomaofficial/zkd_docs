@@ -8,12 +8,14 @@ These resources have a config screen. Changes are live for everyone as soon as y
 
 | Resource | Command | Permission |
 |---|---|---|
+| zkd_gsr | `/zkd_gsr:config` | `zkd_gsr.admin` |
 | zkd_notify | `/zkd_notify:config` | `zkd_notify.admin` |
 
 ## Allow your admins to use it
 
 {% code title="server.cfg" %}
 ```cfg
+add_ace group.admin zkd_gsr.admin allow
 add_ace group.admin zkd_notify.admin allow
 ```
 {% endcode %}

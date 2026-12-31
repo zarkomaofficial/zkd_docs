@@ -1,6 +1,6 @@
 # Configuration
 
-Everything is in `config.lua`.
+Change these in game with `/zkd_gsr:config`, or in `config.lua`. See [In-game settings](../../getting-started/in-game-settings.md) for how the two work together.
 
 ## The test
 
@@ -30,7 +30,7 @@ Turn off water, sinks or gloves with `enabled = false`.
 
 ## Sinks in MLOs
 
-Many MLO sinks are part of the building and can't be targeted. Add their positions instead:
+Many MLO sinks are part of the building and can't be targeted. Add their positions instead. Stand at the sink, open `/zkd_gsr:config` and choose **Washing it off > Add my position**, or edit the file:
 
 {% code title="config.lua" %}
 ```lua

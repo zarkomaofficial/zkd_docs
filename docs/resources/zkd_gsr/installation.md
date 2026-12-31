@@ -13,6 +13,7 @@ ensure zkd_gsr
 {% endcode %}
 
 3. Choose [who can use it](access.md).
-4. Restart the server.
+4. To let your admins change settings in game, add `add_ace group.admin zkd_gsr.admin allow` to `server.cfg`.
+5. Restart the server.
 
 To make officers carry a kit, see [Swab kit item](kit-item.md).

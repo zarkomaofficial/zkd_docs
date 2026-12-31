@@ -14,6 +14,7 @@ Escrow only protects Lua code and some model files. Images, sounds, JSON and web
 | | `bridge/*.lua` | Framework support |
 | | `client/editable.lua` | Notifications, fuel, seatbelt and cruise scripts |
 | zkd_gsr | `config.lua` | All settings and text |
+| | `settings/options.lua` | What is on the config screen |
 | | `client/editable.lua` | Notifications |
 | | `server/bridge.lua` | Framework and inventory support |
 | zkd_interact | `config/*.lua` | All settings, departments and emotes |
