@@ -3,7 +3,7 @@
 
 # Departments and duty
 
-Departments are in `config/departments.lua`. LSPD, BCSO, SASP and SAFR are included as examples.
+Edit departments in game with `/zkd_interact:config`, or in `config/departments.lua`. Clothing for freemode uniforms can only be set in the file. LSPD, BCSO, SASP and SAFR are included as examples.
 
 {% code title="config/departments.lua" %}
 ```lua

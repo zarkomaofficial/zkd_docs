@@ -17,8 +17,8 @@ add_ace group.fire zkd_interact.fire allow
 ```
 {% endcode %}
 
-4. Set up your [departments](departments.md).
-5. Restart the server and press `M`.
+4. Restart the server and press `M`.
+5. Type `/zkd_interact:config` to set up your [departments](departments.md) and other settings.
 
 OneSync must be on. No database is needed.
 

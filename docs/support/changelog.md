@@ -6,6 +6,13 @@ description: What changed in each version.
 
 ## zkd_interact
 
+### 1.5.0
+
+- New config screen: `/zkd_interact:config` changes every setting in game. It needs the `zkd_interact.admin` permission
+- Departments editor: add departments, vehicles, uniforms, loadouts and stations in game
+- Settings are live as soon as you save. Officers stay on duty when their department is moved or edited
+- The page is now one file, `web/index.html`. The logo moved to `web/images/`
+
 ### 1.4.0
 
 - New setting: `Config.PoliceUseFireTools` gives police the Fire and EMS page and its tools. Off by default

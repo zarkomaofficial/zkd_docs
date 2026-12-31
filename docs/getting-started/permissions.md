@@ -18,7 +18,7 @@ Our resources use FiveM's ACE permissions, set in `server.cfg`.
 | `zkd_gsr.admin` | zkd_gsr | Opening the config screen |
 | `zkd_interact.leo` | zkd_interact | Every police department |
 | `zkd_interact.fire` | zkd_interact | Every fire and EMS department |
-| `zkd_interact.admin` | zkd_interact | Repairing vehicles, and releasing prisoners from anywhere |
+| `zkd_interact.admin` | zkd_interact | Opening the config screen, repairing vehicles, and releasing prisoners from anywhere |
 | `zkd_notify.admin` | zkd_notify | Opening the config screen |
 
 You can also create your own for [radio animations](../resources/zkd_radio/talk-animations.md).

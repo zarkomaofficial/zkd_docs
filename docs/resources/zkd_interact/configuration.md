@@ -3,7 +3,7 @@
 
 # Configuration
 
-General settings are in `config/config.lua`, with a comment beside each one.
+Change these in game with `/zkd_interact:config`, or in `config/config.lua`. See [In-game settings](../../getting-started/in-game-settings.md) for how the two work together.
 
 | Section | What it covers |
 |---|---|

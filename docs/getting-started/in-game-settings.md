@@ -10,6 +10,7 @@ These resources have a config screen. Changes are live for everyone as soon as y
 |---|---|---|
 | zkd_gsr | `/zkd_gsr:config` | `zkd_gsr.admin` |
 | zkd_hud | `/zkd_hud:config` | `zkd_hud.admin` |
+| zkd_interact | `/zkd_interact:config` | `zkd_interact.admin` |
 | zkd_notify | `/zkd_notify:config` | `zkd_notify.admin` |
 | zkd_radio | `/zkd_radio:config` | `zkd_radio.admin` |
 
@@ -17,6 +18,7 @@ These resources have a config screen. Changes are live for everyone as soon as y
 
 {% code title="server.cfg" %}
 ```cfg
+add_ace group.admin zkd_interact.admin allow
 add_ace group.admin zkd_hud.admin allow
 add_ace group.admin zkd_radio.admin allow
 add_ace group.admin zkd_gsr.admin allow

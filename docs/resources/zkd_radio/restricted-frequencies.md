@@ -1,6 +1,6 @@
 # Restricted frequencies
 
-Keep civilians off emergency service channels. This is **off** until you set a range.
+Keep civilians off emergency service channels. This is **off** until you set a range, in `/zkd_radio:config` or here.
 
 {% code title="config.lua" %}
 ```lua
