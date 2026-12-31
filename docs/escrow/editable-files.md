@@ -22,6 +22,7 @@ Escrow only protects Lua code and some model files. Images, sounds, JSON and web
 | | `client/editable.lua` | Notifications, vehicle keys and street names |
 | | `server/bridge.lua` | Framework and inventory support |
 | zkd_radio | `config.lua` | All settings |
+| | `settings/options.lua` | What is on the config screen |
 | zkd_notify | `config.lua` | All settings |
 | | `settings/options.lua` | What is on the config screen |
 | | `exports/shim.lua` | Replacing GTA notifications |

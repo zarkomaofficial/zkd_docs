@@ -13,6 +13,7 @@ Our resources use FiveM's ACE permissions, set in `server.cfg`.
 | `zkd_hud.job.bcso` | zkd_hud | Standalone only: shows the player as BCSO |
 | `zkd_hud.job.safr` | zkd_hud | Standalone only: shows the player as SAFR |
 | `zkd_radio.restricted` | zkd_radio | Standalone only: joining restricted frequencies |
+| `zkd_radio.admin` | zkd_radio | Opening the config screen |
 | `zkd_gsr.use` | zkd_gsr | Using the swab kit, on any framework |
 | `zkd_gsr.admin` | zkd_gsr | Opening the config screen |
 | `zkd_interact.leo` | zkd_interact | Every police department |

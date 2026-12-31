@@ -12,8 +12,9 @@ ensure zkd_radio
 ```
 {% endcode %}
 
-4. Set your options in `config.lua`, then restart the server.
-5. In game, press `F10`.
+4. To let your admins change settings in game, add `add_ace group.admin zkd_radio.admin allow` to `server.cfg`.
+5. Restart the server.
+6. In game, press `F10`. Admins can type `/zkd_radio:config` to change the settings.
 
 ## Talk key
 

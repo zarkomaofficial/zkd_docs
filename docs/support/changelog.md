@@ -54,6 +54,14 @@ description: What changed in each version.
 
 ## zkd_radio
 
+### 1.5.0
+
+- New config screen: `/zkd_radio:config` changes every setting in game, including the talk animation list. It needs the `zkd_radio.admin` permission
+- Settings are live as soon as you save. Players are taken off a frequency when it becomes restricted and they can't use it
+- Turn restricted frequencies and talkover protection on or off without clearing their range
+- Fixed `Config.MaxName`, `Config.MaxCallsign` and `Config.Beeps.step` not changing the radio's settings page
+- The page is now one file, `html/index.html`
+
 ### 1.4.3
 
 - Fixed names, jobs and restricted frequencies on Qbox

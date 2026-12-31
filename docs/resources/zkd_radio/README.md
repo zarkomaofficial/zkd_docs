@@ -6,7 +6,7 @@ description: A handheld radio built on pma-voice.
 
 <figure><img src="../../.gitbook/assets/zkd_radio.png" alt="zkd_radio"></figure>
 
-**Version 1.4.3** · QB-Core, Qbox, ESX, Nat2K15 and standalone
+**Version 1.5.0** · QB-Core, Qbox, ESX, Nat2K15 and standalone
 
 ## Features
 

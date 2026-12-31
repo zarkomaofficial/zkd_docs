@@ -1,6 +1,6 @@
 # Configuration
 
-Everything is in `config.lua`.
+Change these in game with `/zkd_radio:config`, or in `config.lua`. See [In-game settings](../../getting-started/in-game-settings.md) for how the two work together.
 
 ## Look
 
@@ -42,6 +42,7 @@ Players can pick their own theme. The list type is set by the server only.
 | `Config.OpenCommand` | `"radio"` | Command that opens the radio |
 | `Config.ListCommand` | `"radiolist"` | Command for the radio list |
 | `Config.Beeps.default` | `20` | Beep volume for new players, in % |
+| `Config.Beeps.step` | `5` | How much each press of + or - changes it, in % |
 | `Config.MaxName` | `32` | Longest name |
 | `Config.MaxCallsign` | `12` | Longest callsign |
 
