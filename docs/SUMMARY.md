@@ -8,6 +8,7 @@
 * [Frameworks](getting-started/frameworks.md)
 * [Permissions](getting-started/permissions.md)
 * [Languages](getting-started/languages.md)
+* [In-game settings](getting-started/in-game-settings.md)
 * [Updating](getting-started/updating.md)
 
 ## Escrow

@@ -81,6 +81,15 @@ description: What changed in each version.
 
 ## zkd_notify
 
+### 0.3.0
+
+- Rebuilt from the ground up, with the same look. Every export, event and setting still works
+- New config screen: `/zkd_notify:config`, with a live preview. It needs the `zkd_notify.admin` permission
+- New setting: `Config.PlayersCanChange` chooses what players can change for themselves
+- New server exports: `Notify` and `Remove`
+- Progress bars now show the key the player has bound to cancel them
+- The page is now one file, `html/index.html`. The logo moved to `html/images/`
+
 ### 0.2.7
 
 - Fixed the top-center and bottom-center positions showing on the left

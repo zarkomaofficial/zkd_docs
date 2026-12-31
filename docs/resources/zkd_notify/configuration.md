@@ -1,6 +1,8 @@
 # Configuration
 
-These are the server's defaults in `config.lua`. Players can change most of them with `/notify settings`, and their choice wins.
+Change these in game with `/zkd_notify:config`, or in `config.lua`. They are your server's defaults. Players can change most of them with `/notify settings`, and their choice wins.
+
+See [In-game settings](../../getting-started/in-game-settings.md) for how the two work together.
 
 | Setting | Default | Options |
 |---|---|---|
@@ -17,6 +19,8 @@ These are the server's defaults in `config.lua`. Players can change most of them
 | `Config.ProgressPosition` | `"bottom-center"` | `bottom-center`, `center`, `top-center` |
 | `Config.Command` | `"notify"` | |
 | `Config.CancelKey` | `"X"` | Cancels a progress bar |
+| `Config.PlayersCanChange` | Everything | `position`, `color`, `style`, `theme`, `tonecolors`, `scale`, `duration`, `sound`, `progress`. Everyone uses your setting for the ones you remove |
+| `Config.Admin` | `"zkd_notify.admin"` | Permission for the config screen |
 | `Config.HideGameFeed` | `false` | See [Replacing GTA notifications](gta-notifications.md) |
 
 ## Sounds
