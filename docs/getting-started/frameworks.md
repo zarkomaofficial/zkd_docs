@@ -12,7 +12,7 @@ description: Supported frameworks and how they are detected.
 | Nat2K15 (framework V2) | `framework` | Yes | Yes | Yes | Yes |
 | Standalone | none | Yes | Yes | Yes | Yes |
 
-`zkd_notify` doesn't use a framework, so it works on all of them.
+`zkd_core` and `zkd_notify` don't use a framework, so they work on all of them.
 
 ## Automatic detection
 

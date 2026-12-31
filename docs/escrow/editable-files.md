@@ -8,6 +8,9 @@ Escrow only protects Lua code and some model files. Images, sounds, JSON and web
 
 | Resource | Open files | Use them for |
 |---|---|---|
+| zkd_core | `config.lua` | Permission names |
+| | `src/shared/modules/*.lua` | Text, options and defaults on the setup and config screens |
+| | `src/client/editable.lua` | Notifications |
 | zkd_hud | `config.lua` | All settings |
 | | `settings/options.lua` | What is on the config screen |
 | | `locales/*.lua` | Text and translations |

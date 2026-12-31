@@ -12,6 +12,7 @@ Welcome to the ZarkomaDevelopment docs. Here you'll find everything you need to 
 
 | Resource | What it does |
 |---|---|
+| [zkd_core](resources/zkd_core/README.md) | Blacklists, world settings and server tools, set up in game |
 | [zkd_hud](resources/zkd_hud/README.md) | A HUD that every player can rearrange and restyle for themselves |
 | [zkd_radio](resources/zkd_radio/README.md) | A handheld radio built on pma-voice |
 | [zkd_gsr](resources/zkd_gsr/README.md) | A gunshot residue swab kit for law enforcement |

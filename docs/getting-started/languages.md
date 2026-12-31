@@ -18,7 +18,7 @@ description: Change the language, or add your own.
 | Polish | `pl` |
 | Turkish | `tr` |
 
-Set the code in the resource's config, then restart it:
+Choose it on the config screen (`/zkd_hud:config` or `/zkd_interact:config`), or set the code in the resource's config and restart it:
 
 {% code title="config.lua" %}
 ```lua
@@ -46,4 +46,6 @@ Department, vehicle, prop and emote names in `zkd_interact` are in its `config` 
 
 ## Other resources
 
-`zkd_gsr` has all its text in `Config.Text` in `config.lua`.
+- `zkd_gsr` has all its text in `Config.Text`, which you can also change with `/zkd_gsr:config`.
+- `zkd_core`, `zkd_radio` and `zkd_notify` are only in English.
+- The config screens are only in English.

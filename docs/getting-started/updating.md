@@ -8,7 +8,7 @@ description: Update without losing your settings.
 2. Download the new version from the [Cfx.re Portal](https://portal.cfx.re/assets/granted-assets).
 3. Delete the old folder and upload the new one.
 4. Copy back your saved data, listed below.
-5. Re-enter your changes in the new `config.lua`.
+5. Re-enter any changes you made in `config.lua`. Settings changed in game are already in `settings.json`.
 6. Restart the server.
 
 {% hint style="warning" %}
@@ -36,7 +36,7 @@ Players' own HUD layouts, radio settings and notification settings are saved on 
 
 ## Knowing when to update
 
-When it starts, each resource shows its version in the server console, and says when there is a newer one. It reads the [changelog](../support/changelog.md) from GitHub and sends nothing. To turn the check off:
+When it starts, each resource shows its version in the server console, and says when there is a newer one. With [zkd_core](../resources/zkd_core/README.md) running, you get one list of them all instead. The check reads the [changelog](../support/changelog.md) from GitHub and sends nothing. To turn the check off:
 
 {% code title="server.cfg" %}
 ```cfg

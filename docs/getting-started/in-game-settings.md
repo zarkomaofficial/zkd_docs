@@ -8,6 +8,7 @@ These resources have a config screen. Changes are live for everyone as soon as y
 
 | Resource | Command | Permission |
 |---|---|---|
+| zkd_core | `/zkd_core:config` | `zkd_core.admin` |
 | zkd_gsr | `/zkd_gsr:config` | `zkd_gsr.admin` |
 | zkd_hud | `/zkd_hud:config` | `zkd_hud.admin` |
 | zkd_interact | `/zkd_interact:config` | `zkd_interact.admin` |
@@ -26,9 +27,15 @@ add_ace group.admin zkd_notify.admin allow
 ```
 {% endcode %}
 
+## All in one place
+
+With [zkd_core](../resources/zkd_core/README.md) running, `/zkd_core:config` lists every other resource that has a config screen. Click one to open it, and use **All resources** to go back.
+
+Anyone with `zkd_core.admin` can open all of them, so they don't need the other permissions.
+
 ## Where changes are saved
 
-`config.lua` holds the defaults. Changes from the screen are saved in the resource's `settings.json`, and they win over `config.lua`.
+`config.lua` holds the defaults. For `zkd_core`, all settings are in `settings.json`. Changes from the screen are saved in the resource's `settings.json`, and they win over `config.lua`.
 
 - A few settings, such as command names and default keys, change after the resource restarts. The screen says so
 - **Back to config.lua** removes a saved change

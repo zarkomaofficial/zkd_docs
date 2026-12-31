@@ -4,6 +4,12 @@ description: What changed in each version.
 
 # Changelog
 
+## zkd_core
+
+### 1.0.0
+
+- First release
+
 ## zkd_interact
 
 ### 1.5.1

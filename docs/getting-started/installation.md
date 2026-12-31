@@ -34,6 +34,7 @@ ensure pma-voice
 ensure ox_target
 
 # ZarkomaDevelopment
+ensure zkd_core
 ensure zkd_notify
 ensure zkd_hud
 ensure zkd_radio
@@ -46,12 +47,15 @@ Leave out anything you don't have, and swap `qb-core` for your own framework.
 
 ## 4. Configure
 
-Open the resource's `config.lua`, change what you need, then restart the server.
+Give your admins [permission](permissions.md), then open the resource's [config screen](in-game-settings.md) in game, such as `/zkd_hud:config`. For `zkd_core`, type `/zkd_core:setup`.
+
+You can also edit `config.lua` and restart the server.
 
 ## Requirements
 
 | Resource | Needs | Works with |
 |---|---|---|
+| zkd_core | OneSync | Most notification scripts. See [Notifications](../resources/zkd_core/notifications.md) |
 | zkd_hud | Nothing. OneSync for synced indicators | See [Compatibility](../resources/zkd_hud/compatibility.md) |
 | zkd_radio | `pma-voice` | `rpemotes-reborn`, `dpemotes` |
 | zkd_gsr | `ox_target` or `qb-target` | `ox_inventory`, `qb-inventory`, ESX inventory |

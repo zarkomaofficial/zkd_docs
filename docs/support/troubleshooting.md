@@ -15,7 +15,49 @@ description: Common problems and how to fix them.
 
 - Start the framework first.
 - Check its folder name matches `Config.FrameworkResources`.
-- Set `Config.Framework` yourself. See [Frameworks](../getting-started/frameworks.md).
+- Set the framework yourself, on the config screen or in `config.lua`. See [Frameworks](../getting-started/frameworks.md).
+
+## A setting in config.lua does nothing
+
+It was probably changed on the config screen, which wins. Open the screen and choose **Back to config.lua**. See [In-game settings](../getting-started/in-game-settings.md).
+
+## The config screen says I can't do that
+
+You don't have the resource's permission. Add it in `server.cfg`, as shown in [Permissions](../getting-started/permissions.md), then restart the server.
+
+## zkd_core
+
+<details>
+
+<summary>Nothing happens after I install it</summary>
+
+Everything is off until you finish `/zkd_core:setup`.
+
+</details>
+
+<details>
+
+<summary>One of my scripts can't spawn its vehicle, ped or prop</summary>
+
+Its model is probably on a blacklist. Remove it from the list in `/zkd_core:config`. If the script spawns many things at once, raise **Most spawns in 10 seconds** under **Protection**.
+
+</details>
+
+<details>
+
+<summary>The time or weather keeps jumping</summary>
+
+Two scripts are controlling it. Turn off **Time and weather**, or stop the other script.
+
+</details>
+
+<details>
+
+<summary>A resource is missing from the config list</summary>
+
+Only running resources with a config screen are listed. Update it to the newest version.
+
+</details>
 
 ## zkd_hud
 
@@ -107,7 +149,7 @@ Run `gsrcheck <player id>` in the server console to see if they have access. On 
 
 <summary>I can't wash my hands at a sink</summary>
 
-It's probably part of an MLO. Add its position to `Config.Sinks.spots`.
+It's probably part of an MLO. Stand at it, open `/zkd_gsr:config` and choose **Washing it off > Add my position**.
 
 </details>
 

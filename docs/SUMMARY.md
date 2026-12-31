@@ -20,6 +20,11 @@
 
 ## Resources
 
+* [zkd_core](resources/zkd_core/README.md)
+  * [Installation](resources/zkd_core/installation.md)
+  * [What it can do](resources/zkd_core/modules.md)
+  * [Notifications](resources/zkd_core/notifications.md)
+  * [Exports](resources/zkd_core/exports.md)
 * [zkd_hud](resources/zkd_hud/README.md)
   * [Installation](resources/zkd_hud/installation.md)
   * [Commands and keys](resources/zkd_hud/commands.md)
