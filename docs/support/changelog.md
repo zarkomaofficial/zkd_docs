@@ -4,6 +4,12 @@ description: What changed in each version.
 
 # Changelog
 
+## zkd_megaphone
+
+### 1.2.0
+
+- First release
+
 ## zkd_core
 
 ### 1.0.0

@@ -48,4 +48,5 @@ Department, vehicle, prop and emote names in `zkd_interact` are in its `config` 
 
 - `zkd_gsr` has all its text in `Config.Text`, which you can also change with `/zkd_gsr:config`.
 - `zkd_core`, `zkd_radio` and `zkd_notify` are only in English.
+- `zkd_megaphone` is in English. You can translate its messages in `Config.Text`.
 - The config screens are only in English.

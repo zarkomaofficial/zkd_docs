@@ -187,6 +187,32 @@ It's turned off while `rpemotes-reborn` or `dpemotes` is installed. Use the menu
 
 </details>
 
+## zkd_megaphone
+
+<details>
+
+<summary>Nobody hears the effect, or it doesn't reach any further</summary>
+
+One of the two `setr` lines is missing, or is below `ensure pma-voice`. See [Installation](../resources/zkd_megaphone/installation.md). Restart the whole server after adding them.
+
+</details>
+
+<details>
+
+<summary>The megaphone is invisible</summary>
+
+Restart the whole server once after installing, then reconnect.
+
+</details>
+
+<details>
+
+<summary>I can't use the PA in my vehicle</summary>
+
+It may not be in GTA's emergency class. Add its spawn name under **Car PA > Other vehicles** on the config screen. Also check you're in one of the front seats.
+
+</details>
+
 ## zkd_notify
 
 <details>

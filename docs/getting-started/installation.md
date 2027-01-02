@@ -40,6 +40,7 @@ ensure zkd_hud
 ensure zkd_radio
 ensure zkd_gsr
 ensure zkd_interact
+ensure zkd_megaphone
 ```
 {% endcode %}
 
@@ -60,4 +61,5 @@ You can also edit `config.lua` and restart the server.
 | zkd_radio | `pma-voice` | `rpemotes-reborn`, `dpemotes` |
 | zkd_gsr | `ox_target` or `qb-target` | `ox_inventory`, `qb-inventory`, ESX inventory |
 | zkd_interact | OneSync | See [its install page](../resources/zkd_interact/installation.md) |
+| zkd_megaphone | `pma-voice`, with [two settings](../resources/zkd_megaphone/installation.md) | `ox_inventory`, and your framework's inventory |
 | zkd_notify | Nothing | Any Lua resource |

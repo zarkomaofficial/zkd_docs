@@ -17,6 +17,7 @@ Welcome to the ZarkomaDevelopment docs. Here you'll find everything you need to 
 | [zkd_radio](resources/zkd_radio/README.md) | A handheld radio built on pma-voice |
 | [zkd_gsr](resources/zkd_gsr/README.md) | A gunshot residue swab kit for law enforcement |
 | [zkd_interact](resources/zkd_interact/README.md) | An interaction menu for police, fire, EMS and civilians |
+| [zkd_megaphone](resources/zkd_megaphone/README.md) | A handheld megaphone and car PA for pma-voice |
 | [zkd_notify](resources/zkd_notify/README.md) | Notifications and progress bars |
 
 ## Just bought something?
